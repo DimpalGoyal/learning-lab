@@ -32,7 +32,7 @@ def get_response(user_input):
         score = 0
         for keyword in data["keywords"]:
             if keyword in user_input:
-                score +=1
+                score += len(keyword)
 
         if score > best_score:
             best_score = score
